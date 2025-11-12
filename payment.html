@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="payment.css">
+    <title>payment</title>
+</head>
+<body>
+    <div class="container">
+    <form action="">
+    <h1>Payment Form</h1>
+    <p class="imp">Required Fileds are followed by *</p>
+    <h2>Contact Information</h2>
+    <p>Name:<span class="imp">*</span><input type="text"name="name" placeholder="Atmadeep Maity" required></p>
+    <fieldset>
+    <legend>Gender<span class="imp">*</span></legend>
+    <p>
+        Male <input type="radio" name="gender" id="gender"required>
+        Female <input type="radio" name="gender" id="gender"required>
+    </p>
+    </fieldset>
+    <p>Adress: <span class="imp">*</span><textarea name="Adress" id="Adress"cols="100"rows="8" placeholder="Please Enter Your Adress"></textarea></p>
+    <p>Email: <input type="email" name="email"id="email"placeholder="atmadeepmaity@gmail.com"></p>
+    <p>Pincode: <span class="imp">*</span><input type="number"name="pincode"id="pincode" placeholder="721101"required></p>
+    <hr>
+    <h2>Payment Information</h2>
+    <p>
+        Card Type:<span class="imp">*</span>
+        <select name="card_type" id="card_type" required>
+            <option value="">--Select a Card Type--</option>
+            <option value="visa">Visa</option>
+            <option value="Rupay">Rupay</option>
+            <option value="Mastercard">Mastercard</option>required
+        </select>
+    </p>
+    <p>Card Number: <span class="imp">*</span><input type="number"name="number"id="number" placeholder="2193 0329 9021 4958" required></p>
+    <p>Expiration Date: <span class="imp">*</span><input type="date"name="date"id="date" required></p>
+    <p>Cvv: <span class="imp">*</span><input type="password"name="cvv"id="cvv" required></p>
+    <input type="submit"value="Pay Now">
+    </form>
+    </div>
+</body>
+</html>

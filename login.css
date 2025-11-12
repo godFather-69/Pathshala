@@ -1,0 +1,101 @@
+* {
+    box-sizing: border-box;
+}
+*{
+    background-color:rgba(127, 255, 212, 0.217);
+}
+a{
+    color: black;
+    font-weight: 800;
+    border:2px solid black;
+    background-color: lightcoral;
+    font-size: 24px;
+    text-decoration: none;
+}
+a:hover{
+    background-color: greenyellow;
+}
+h1{
+    text-align: center;
+    text-decoration: solid;
+    color: rgb(238, 14, 14);
+    font-weight: 800;
+    font-size: 44px;
+    text-transform: uppercase;
+    font-family: Arial, Helvetica, sans-serif ;
+    padding: 20px;
+    background-color: aquamarine;
+}
+h1+p{
+    color: red;
+    text-align: right;
+    font-weight: 800;
+    background-color: aquamarine;
+}
+.req{
+    color: red;
+    background-color: aquamarine;
+}
+form {
+  background-color: aquamarine;
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(244, 136, 4, 0.1);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border:1.5px solid red;
+}
+.imp{
+    color: black;
+    text-align:left;
+    background-color:aquamarine;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight: 800;
+}
+input[type="submit"]{
+    text-align: center;
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    border: none;
+    box-sizing: content-box;
+    width: 100%;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: orange;
+    padding: 12px 3px;
+    font-size: 16px;
+}
+input[type="submit"]:hover{
+        background-color: #4caf4c;
+}
+input [type="text"],
+input [type="number"],
+input [type="email"],
+select,
+textarea{
+    width:100%;
+    padding: 12px;
+    border: 1px solid #fb0707;
+    border-radius: 5px;
+    margin: 10px;
+    box-sizing: border-box;
+}
+fieldset{
+    background-color: aquamarine;
+    border: 1px solid black;
+}
+#please{
+    background-color: aquamarine;
+    font-weight: 550;
+}
+.new{
+    font-weight: 550;
+    background-color:rgba(127, 255, 212, 0.217);
+}
+select{
+    background-color:rgba(127, 255, 212, 0.217);
+    font-weight: 550;
+}

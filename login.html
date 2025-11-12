@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>user login</title>
+</head>
+<body>
+    <a href="home.html">Home</a>
+    <form action="">
+        <h1>User login</h1>
+        <p>Required Fileds are followed by *</p>
+        <p class="imp"> Name: <span class="req">*</span><input type="text"name="name"id="name"placeholder="Atmadeep Maity"required></p>
+        <fieldset>
+            <legend class="imp">Gender: <span class="req">*</span></legend>
+            <p id="please">
+                Male <input type="radio"name="gender"id="gender"required>
+                Female <input type="radio"name="gender"id="gender"required>
+            </p>
+        </fieldset>
+        <p class="imp">Mobile Number: <span class="req">*</span> <input type="number"name="number"id="number" placeholder="2387682353"required></p>
+        <p class="imp">Email Adress: <span class="req">*</span><input type="email"name="email"id="email"placeholder="atmadeepmaity@gmail.com"required></p>
+        <p class="imp">Adress: <textarea name="adress" id="adress"rows="8"column="100"placeholder="Please Enter Your Adress"></textarea></p>
+        <p class="imp">Pincode: <span class="req">*</span> <input type="number"name="pin"id="pin"placeholder="721101"required></p>
+        <p class="imp">Type: <span class="req">*</span>
+            <select name="type"id="type"required>
+                <option value="" class="new">--Please Choose an Option--</option>
+                <option value="teacher" class="new">Teacher</option>
+                <option value="student" class="new">Student</option>
+            </select>
+        </p>
+        <input type="submit">
+    </form>
+</body>
+</html>
